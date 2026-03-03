@@ -1,32 +1,44 @@
 # Voices and Voice Profiles
 
-The **AI Voice Lab** is the heart of Audiobook Studio's personalized narration.
+The **AI Voice Lab** is the standard for managing your narrator library. It uses a unified **Voice** and **Variant** model to keep your workspace organized and efficient.
 
-## 🎙️ Creating a Voice Profile
+## 🎙️ Core Concepts
 
-1. **Name Your Profile**: Use descriptive names (e.g., "Narrator - Warm", "Kaelen - Deep").
-2. **Add Samples**: Drag and drop 3–5 high-quality `.wav` files into the profile dropzone.
-3. **Build Profile**: Click **Build Voice**. The system will process your samples and create a unique voice model.
-4. **Test & Preview**: Type some text into the **Edit Script** box and click **Play**. The system will generate a short preview clip.
+- **Voice**: A high-level narrator identity (e.g., "Narrator", "Dracula").
+- **Variants**: Stylistic or emotional variations of that same voice (e.g., "Normal", "Angry", "Whisper").
+- **Samples**: The reference audio files used to "clone" the voice.
 
-## 🗣️ Speaker Grouping
+Each **Voice** always has at least one variant (usually the "Default" variant). You can add as many variants as you need to capture different performances.
 
-You can group multiple voice profiles under a single **Speaker**.
+## 🚀 Creating and Managing Voices
 
-- **Assign to Speaker**: Link a profile to a speaker identity.
-- **Variant Name**: Give the profile a variant (e.g., "Whisper", "Angry").
-- **Default Profile**: Set which profile under a speaker should be used by default in the Performance tab.
+1. **New Voice**: Click **+ New Voice** at the top. Give it a name like "Victor the Vampire".
+2. **Accordion Voice List**: The list uses an **Accordion** layout. Opening one voice card automatically collapses others to keep your view clean.
+3. **Unified Model**: Narrators follow a clear **Voice** (identity) and **Variant** (style) hierarchy. Each Voice always has at least one variant.
+4. **Add Samples**: Drop 3–5 high-quality `.wav` files into the **Samples** section.
+   - _Note_: For new variants with no samples, this section auto-expands so you can get to work immediately.
+5. **Build**: Click **Build Voice**. Once built, the Samples section auto-collapses to provide a cleaner view of the performance controls.
+6. **Add Variants**: Use the **+ Variant** button inside the expanded voice card to create a new stylistic companion for that voice.
 
-## ⚠️ Rebuild Required
+![AI Voice Lab showing the accordion list of narrator profiles](images/voice-lab-list.png)
 
-**Important**: Adding or removing voice samples does **NOT** automatically update the voice model.
+## 🗣️ UI & Navigation
 
-- After making changes to the samples list, you must click **Rebuild Voice** to regenerate the engine-ready model.
+- **Mini Expansion Chevron**: Located in the bottom-right of the Voice avatar. It rotates to show expansion state.
+- **Update Indicator**: A tiny rotating arrow in the top-left of the avatar indicates if a variant needs samples or a rebuild.
+- **Variant Count Badge**: Displayed in the card header for voices with multiple stylistic variations.
+- **Variant Tabs**: Switch between different styles easily. Selecting a tab in a collapsed card will intelligently auto-expand it.
+- **Streaming Build Status**: A "BUILDING..." status label persists through sample generation for real-time feedback.
+- **Kebab Menu**: Access the **Delete Voice** action from the top-right of the card. This will remove the speaker and cascade deletion to all variant folders and samples on disk.
 
-## ⚙️ Profile Settings
+![Expanded Voice card showing variant tabs and sample management](images/voice-card-expanded.png)
 
-- **Speed Multiplier**: Adjust the default speaking rate for this specific voice (0.5x to 2.0x).
-- **Default Script**: Customize the text used for previewing this voice.
+## ⚙️ Performance Tuning
+
+- **Playback Speed**: Adjust the default speaking rate (0.5x to 2.0x) using the pill-style popover.
+- **Edit Script**: Customize the preview text. Testing a voice generates a private preview clip for that specific variant.
+- **Build Progress**: Real-time progress indicators and a **"BUILDING..."** status label show you exactly where the voice is in the cloning process, persisting until the new sample is ready.
+- **Contextual Management**: In the samples list, the **Delete (X)** button is hidden by default and only appears when hovering over a specific row to keep the interface clean while managing audio.
 
 ---
 
