@@ -21,7 +21,7 @@ This is where you manage the structure of your book.
 - **Metadata**: Click the settings icon to change title, author, or the book's cover.
 - **Assemble Audiobook**: Located at the top right of the Project View.
 
-![Project View highlighting the Chapters list and Assembly button](images/project-view.png)
+![Project View highlighting the Chapters list and Assembly button](images/project-view.jpg)
 
 ### 2. Characters Tab
 
@@ -30,7 +30,7 @@ Manage the personas within your project.
 - **Assign Profiles**: Link a project character to a Voice Variant from the AI Voice Lab.
 - **Bulk Actions**: Select multiple segments to generate audio or change voices at once.
 
-![Characters tab showing persona mapping to AI voices](images/characters-tab.png)
+![Characters tab showing persona mapping to AI voices](images/characters-tab.jpg)
 
 ## 📝 Chapter Editor
 
@@ -41,7 +41,7 @@ Clicking a chapter opens the **Chapter Editor**, which has four primary workflow
 3. **Performance**: Granular segment management, playback, and per-segment generation.
 4. **Preview**: See how the text will be partitioned by the engine.
 
-![Chapter Editor showing the Performance tab and audio segments](images/chapter-editor.png)
+![Chapter Editor showing the Performance tab and audio segments](images/chapter-editor.jpg)
 
 ## 🖼️ Covers and Metadata
 

@@ -11,7 +11,7 @@ Access settings via the Sidebar menu.
 - **Backfill MP3s**: Scans your library and generates missing MP3 files for existing chapters.
 - **System Console**: Toggle the visibility of real-time server logs.
 
-![Settings Tray popover showing synthesis preferences](images/settings-tray.png)
+![Settings Tray popover showing synthesis preferences](images/settings-tray.jpg)
 
 ## 📁 Storage Locations
 
